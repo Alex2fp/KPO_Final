@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# KPO_Final
-=======
 # GoZon microservices (Orders + Payments)
 
 Реализованы два микросервиса — **Orders Service** и **Payments Service** — с асинхронной обработкой оплаты заказов через брокер сообщений и гарантиями доставки.
