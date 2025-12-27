@@ -1,0 +1,18 @@
+# .NET
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Docker
+**/docker-data/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
